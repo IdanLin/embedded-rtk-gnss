@@ -1,0 +1,46 @@
+# ===== Visual Studio (pc-prototype) =====
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww]in32/
+[Aa][Rr][Mm]64/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.tlog
+*.lastbuildstate
+*.log
+
+# ===== STM32CubeIDE (stm32-firmware) =====
+**/Debug/
+**/Release/
+.metadata/
+*.launch
+.settings/language.settings.xml
+
+# ===== ESP32 (esp32-firmware) =====
+**/build/
+.pio/
+sdkconfig.old
+
+# ===== General =====
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+.vscode/
+Thumbs.db
+desktop.ini
+
+# ===== Large GNSS recordings (keep small samples only) =====
+test-data/**/*_large.*
+*.rtcm3.big
