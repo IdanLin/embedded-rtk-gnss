@@ -1,5 +1,7 @@
-# ===== Visual Studio (pc-prototype) =====
+# ===== Visual Studio / CMake (rtk_on_pc) =====
 .vs/
+out/
+CMakeUserPresets.json
 [Dd]ebug/
 [Rr]elease/
 x64/
