@@ -32,6 +32,9 @@ x86/
 **/build/
 .pio/
 sdkconfig.old
+**/managed_components/
+# sdkconfig holds the WiFi password - keep only sdkconfig.defaults in git
+esp_ntrip/sdkconfig
 
 # ===== General =====
 *.o
