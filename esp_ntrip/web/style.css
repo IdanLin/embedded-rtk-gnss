@@ -1,0 +1,15 @@
+body { font-family: system-ui, sans-serif; max-width: 400px; margin: 2rem auto; padding: 0 1rem; }
+h2 { font-size: 1.1rem; margin-top: 2rem; }
+input, button { display: block; width: 100%; font-size: 1rem; padding: .6rem; margin: .4rem 0; box-sizing: border-box; border-radius: 10px; border: 1px solid #ccc; }
+label { display: block; color: #555; }
+.buttons { display: flex; gap: .5rem; margin-top: 1rem; }
+button:disabled { opacity: .4; }
+table { width: 100%; border-collapse: collapse; }
+td { padding: .5rem .3rem; border-bottom: 1px solid #eee; }
+td:first-child { color: #666; width: 30%; }
+ul { list-style: none; padding: 0; }
+li { padding: .6rem; border-bottom: 1px solid #eee; cursor: pointer; }
+li:hover { background: #f3f3f3; }
+.connected, .streaming { color: #080; }
+.connecting, .searching, .finding_station, .starting { color: #b60; }
+.failed, .error, .stopped { color: #c00; }
